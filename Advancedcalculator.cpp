@@ -29,7 +29,7 @@ using namespace std;
             {
                 s.push(ch);
             }
-            else if (ch == ')')
+            else if (ch == ')') 
             {
                 if (s.empty()) return false;
                 s.pop(); 
