@@ -54,7 +54,7 @@ using namespace std;
 
         if (op == '/')
         {
-            if (y == 0)
+            if (y == 0) 
             {
                 std::cout << "Error: Division by zero" << std::endl;
                 return 0;
