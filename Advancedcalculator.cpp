@@ -19,7 +19,7 @@ using namespace std;
 
     bool calculator:: checkvalid(const std::string& data)
     {
-        std::stack<char> s;
+        std::stack<char> s; 
 
         for (int i = 0; i < data.length(); i++) 
         { 
