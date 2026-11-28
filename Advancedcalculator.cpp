@@ -47,7 +47,7 @@ using namespace std;
     {
         if (op == '^') 
         return std::pow(x, y);
- 
+  
         if (op == '*')
 
             return x * y;
