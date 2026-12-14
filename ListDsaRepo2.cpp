@@ -21,7 +21,7 @@ public:
 	void setnext(node* ptr)
 	{
 		next = ptr;
-	}
+	} 
 	node* getnext()
 	{
 		return next;
