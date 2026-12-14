@@ -48,7 +48,7 @@ public:
 		{
 			head = newnode;
 			position = newnode;
-			newnode->setnext(head); // for the circular list
+			newnode->setnext(head); // for the circular list yah
 		}
 		else { 
 			newnode->setnext(position->getnext()); 
