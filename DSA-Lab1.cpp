@@ -20,7 +20,7 @@ bool isOperator(char c)
 {
     return c == '+' || c == '-' || c == '*' || c == '/' || c == '^';
 }
-
+ 
 string infixToPostfix(string s)
 {
     stack<char> st;
