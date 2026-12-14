@@ -72,7 +72,7 @@ string infixToPostfix(string s)
     return result;
 }
 
-int main()
+int main() 
 {
     string infix;
 
@@ -80,6 +80,6 @@ int main()
     cin >> infix;
 
     cout << "Postfix Expression: " << infixToPostfix(infix) << endl;
-
+ 
     return 0;
 }
