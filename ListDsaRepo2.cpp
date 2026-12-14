@@ -71,7 +71,7 @@ public:
 			newnode->setnext(head);
 			head = newnode;
 			position->setnext(head);
-		}
+		} 
 		size++;
 	}
 	void insertafter(int valafter, int newval)
