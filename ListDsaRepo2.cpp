@@ -3,7 +3,7 @@
 #include<iostream>
 using namespace std;
 class node {
-private:
+private: 
 	int data;
 	node* next;
 public: 
