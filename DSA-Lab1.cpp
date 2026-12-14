@@ -15,7 +15,7 @@ int precedence(char op)
     else 
         return -1;
 }
-
+ 
 bool isOperator(char c)
 {
     return c == '+' || c == '-' || c == '*' || c == '/' || c == '^';
