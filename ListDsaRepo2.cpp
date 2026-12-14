@@ -42,7 +42,7 @@ public:
 	void insert(int val)
 	{
 		node* newnode = new node();
-		newnode->setdata(val);
+		newnode->setdata(val); 
 		newnode->setnext(nullptr);
 		if (head == nullptr)
 		{
