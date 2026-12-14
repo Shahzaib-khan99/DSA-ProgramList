@@ -25,7 +25,7 @@ public:
 	node* getnext()
 	{
 		return next;
-	}
+	} 
 };
 class list {
 private:
