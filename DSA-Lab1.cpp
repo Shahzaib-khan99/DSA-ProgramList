@@ -36,10 +36,10 @@ string infixToPostfix(string s)
         {
             result += c;
         }
-        else if (c == '(')
+        else if (c == '(') 
         {
             st.push(c);
-        }
+        }    
         else if (c == ')')
         {
             while (!st.empty() && st.top() != '(')
