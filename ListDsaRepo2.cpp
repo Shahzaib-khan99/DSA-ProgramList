@@ -50,7 +50,7 @@ public:
 			position = newnode;
 			newnode->setnext(head); // for the circular list
 		}
-		else {
+		else { 
 			newnode->setnext(position->getnext());
 			position->setnext(newnode);
 			position = newnode;
