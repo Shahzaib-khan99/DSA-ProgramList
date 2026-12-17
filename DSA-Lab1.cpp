@@ -6,7 +6,7 @@ using namespace std;
 
 int precedence(char op) 
 {                   
-    if (op == '^')  
+    if (op == '^')                      
         return 3;   
     else if (op == '*' || op == '/')
         return 2;
