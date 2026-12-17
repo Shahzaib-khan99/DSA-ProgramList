@@ -4,7 +4,7 @@
 
 using namespace std; 
 
-int precedence(char op)
+int precedence(char op) 
 {
     if (op == '^')  
         return 3;   
