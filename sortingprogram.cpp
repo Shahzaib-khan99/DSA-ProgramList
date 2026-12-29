@@ -18,7 +18,7 @@ std::chrono::microseconds correct_selectionsort(int* arr, int s) {
 			if (arr[j] < min)
 			{
 				minindex = j;
-			}
+			} 
 		}
 
 		if (minindex != i)
