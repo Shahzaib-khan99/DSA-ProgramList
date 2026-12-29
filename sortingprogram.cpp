@@ -68,7 +68,7 @@ std::chrono::microseconds bubblesort(int* arr, int s)
 		if (swapping == false)
 		{
 			auto stop{ std::chrono::steady_clock::now() };
-			return std::chrono::duration_cast<std::chrono::microseconds>(stop - start);
+			return std::chrono::duration_cast<std::chrono::microseconds>(stop - start); 
 		}
 	}
 
